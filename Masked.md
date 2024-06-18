@@ -1,16 +1,16 @@
 I will write here the rough logical process of the masked.
 
 ## All masked go through the following steps in their Update method.
-1 - check if they are holding an object and dead.. if they are.. drop the object.
-2 - check if they dead, if they are, stop updating.
-3 - check if they have a walkie, and if so, use it.
-4 - select a Personality if they don't have one.
-5 - Select movement animation every update
-6 - select item held animation every update
-7 - calculate the positions/reachability of objects in the world
-8 - detect players nearby and act appropriately base off the selected personality
-9 - Set Focus/Activity if change of focus/personality is allowed
-10 - do focus/activity
+1. check if they are holding an object and dead.. if they are.. drop the object.
+1. check if they dead, if they are, stop updating.
+1. check if they have a walkie, and if so, use it.
+1. select a Personality if they don't have one.
+1. Select movement animation every update
+1. select item held animation every update
+1. calculate the positions/reachability of objects in the world
+1. detect players nearby and act appropriately base off the selected personality
+1. Set Focus/Activity if change of focus/personality is allowed
+1. do focus/activity
 
 ## Masked Personalities and Focus's
 ### Cunning
