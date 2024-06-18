@@ -1,0 +1,52 @@
+# Masked
+I will write here the rough logical process of the masked.
+
+## All masked go through the following steps in their Update method.
+1 - check if they are holding an object and dead.. if they are.. drop the object.
+2 - check if they dead, if they are, stop updating.
+3 - check if they have a walkie, and if so, use it.
+4 - select a Personality if they don't have one.
+5 - Select movement animation every update
+6 - select item held animation every update
+7 - calculate the positions/reachability of objects in the world
+8 - detect players nearby and act appropriately base off the selected personality
+9 - Set Focus/Activity if change of focus/personality is allowed
+10 - do focus/activity
+
+## Masked Personalities and Focus's
+### Cunning
+1. Terminal - calls in a fake item dropship containing no items
+2. Items - steals items from the ship and hides them in bushes around the ship
+3. Breaker Box - will turn off the breaker box if it realises it is turned on.
+
+### Deceiving
+1. Terminal - will enter codes into the terminal, turning off spiketraps/mines/turrets at random, as well as opening/closing doors.
+2. Items - will bring items to the ship in an attempt to trick you into thinking they are not a masked.
+3. Player - will focus on a player, stop, stare, emote, dance, in order to trick you into thinking they are not a masked.
+
+### Stealthy
+1. Hiding - will attempt to run away and hide from players
+2. Mimicking - will attempt to copy players
+
+### Aggressive
+1. Items - will try to find a shotgun, pick it up, and use it, if another player has it, will try to use a shovel to kill the player and take the shotgun.
+2. Player - will stalk a specific player until they are dead or is unable to track them anymore.
+
+### Insane
+1. Terminal - will send signal translator messages to trick/confuse (or help?) the players.
+
+## Masked Activity's
+These activites can be done by all masked, although some masked, may do them in their own way, and not all activites are available by default, some require certain circumstances.
+
+### Re-Positioning Activities
+These activities exist to so masked do not congregate in one place and are always "on the move" with something to do as well as kick starting the Focus's
+1. ItemLocker - find and walk to the item locker in the player ship (only when "outside")
+2. MainEntrance - find and walk to the main entrance.
+3. FireExit - find and walk to the fire exit(s). (not implemented yet)
+4. BreakerBox - find and walk to the breaker box. (only when "inside")
+5. Apparatus - find and walk to the apparatus. (not implemented yet)
+
+
+### Misc Activities
+1. RandomPlayer - find a random player.
+2. RandomItem - find a random item (not implemented yet)
