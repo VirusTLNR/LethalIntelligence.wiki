@@ -8,7 +8,8 @@ I will write here the rough logical process of the masked.
 1. Select movement animation every update
 1. select item held animation every update
 1. calculate the positions/reachability of objects in the world
-1. detect players nearby and act appropriately base off the selected personality
+1. detect players nearby and act appropriately based off the selected personality
+1. target and kill players if their personality and current focus/activity allows.
 1. Set Focus/Activity if change of focus/personality is allowed
 1. do focus/activity
 
@@ -20,16 +21,16 @@ I will write here the rough logical process of the masked.
 
 ### Deceiving
 1. Terminal - will enter codes into the terminal, turning off spiketraps/mines/turrets at random, as well as opening/closing doors.
-2. Items - will bring items to the ship in an attempt to trick you into thinking they are not a masked.
-3. Player - will focus on a player, stop, stare, emote, dance, in order to trick you into thinking they are not a masked.
+1. Items - will bring items to the ship in an attempt to trick you into thinking they are not a masked.
+1. Player - will focus on a player, stop, stare, emote, dance, in order to trick you into thinking they are not a masked.
 
 ### Stealthy
 1. Hiding - will attempt to run away and hide from players
-2. Mimicking - will attempt to copy players
+1. Mimicking - will attempt to copy players
 
 ### Aggressive
 1. Items - will try to find a shotgun, pick it up, and use it, if another player has it, will try to use a shovel to kill the player and take the shotgun.
-2. Player - will stalk a specific player until they are dead or is unable to track them anymore.
+1. Player - will stalk a specific player until they are dead or is unable to track them anymore.
 
 ### Insane
 1. Terminal - will send signal translator messages to trick/confuse (or help?) the players.
