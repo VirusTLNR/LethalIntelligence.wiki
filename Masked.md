@@ -1,4 +1,3 @@
-# Masked
 I will write here the rough logical process of the masked.
 
 ## All masked go through the following steps in their Update method.
