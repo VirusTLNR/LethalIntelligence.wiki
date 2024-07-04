@@ -7,7 +7,7 @@ I will write here the rough logical process of the masked.
 1. select a Personality if they don't have one.
 1. Select movement animation every update
 1. select item held animation every update
-1. calculate the positions/reachability of objects in the world
+1. calculate the positions/reachability of objects in the ship, moon and interior
 1. detect players nearby and act appropriately based off the selected personality
 1. target and kill players if their personality and current focus/activity allows.
 1. Set Focus/Activity if change of focus/personality is allowed
