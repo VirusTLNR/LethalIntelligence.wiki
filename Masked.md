@@ -34,6 +34,8 @@ I will write here the rough logical process of the masked.
 
 ### Insane
 1. Terminal - will send signal translator messages to trick/confuse (or help?) the players.
+1. Apparatus - after 2pm, find and destroy the apparatus.
+1. Escape - for only an Insane masked who completed the Apparatus focus, they will head to the ship, send out a warning, and then leave.
 
 ## Masked Activity's
 These activites can be done by all masked, although some masked, may do them in their own way, and not all activites are available by default, some require certain circumstances.
@@ -44,7 +46,7 @@ These activities exist to so masked do not congregate in one place and are alway
 2. MainEntrance - find and walk to the main entrance.
 3. FireExit - find and walk to the fire exit(s). (not implemented yet)
 4. BreakerBox - find and walk to the breaker box. (only when "inside")
-5. Apparatus - find and walk to the apparatus. (not implemented yet)
+5. Apparatus - find and walk to the apparatus. (only when "inside")
 
 
 ### Misc Activities
