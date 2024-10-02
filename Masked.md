@@ -52,3 +52,7 @@ These activities exist to so masked do not congregate in one place and are alway
 ### Misc Activities
 1. RandomPlayer - find a random player.
 2. RandomItem - find a random item (not implemented yet)
+
+### WalkieTalkies
+If mirage/skinwalkers/wendigos voice cloning are installed, Stealthy, Deceiving or Insane will pick up a walkietalkie if they see one.
+They will then use this walkie talkie, to communicate the played voice to others.
