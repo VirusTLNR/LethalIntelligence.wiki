@@ -44,14 +44,14 @@ These activites can be done by all masked, although some masked, may do them in 
 These activities exist to so masked do not congregate in one place and are always "on the move" with something to do as well as kick starting the Focus's
 1. ItemLocker - find and walk to the item locker in the player ship (only when "outside")
 2. MainEntrance - find and walk to the main entrance.
-3. FireExit - find and walk to the fire exit(s). (not implemented yet)
+3. FireExit - find and walk to the fire exit(s).
 4. BreakerBox - find and walk to the breaker box. (only when "inside")
 5. Apparatus - find and walk to the apparatus. (only when "inside")
 
 
 ### Misc Activities
 1. RandomPlayer - find a random player.
-2. RandomItem - find a random item (not implemented yet)
+2. RandomItem - find a random item
 
 ### WalkieTalkies
 If mirage/skinwalkers/wendigos voice cloning are installed, Stealthy, Deceiving or Insane will pick up a walkietalkie if they see one.
